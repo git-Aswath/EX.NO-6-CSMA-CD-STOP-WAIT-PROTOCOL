@@ -82,7 +82,9 @@ $ns at 8.0 "finish"
 $ns run
 ``` 
 # OUTPUT
-<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/c655df0f-ef91-4bc7-b988-0c5115186d59" />
+
+
+<img width="1290" height="811" alt="image" src="https://github.com/user-attachments/assets/d4ede05f-7ebf-4f1f-b112-2044046dfa49" />
 
 
 
